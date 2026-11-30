@@ -9,7 +9,7 @@ last_name: Xu
 superuser: true
 
 # Role/position
-role: MEng bioengineering
+role: MEng Bioengineering
 start_date: 2026-12-01
 end_date:
 
